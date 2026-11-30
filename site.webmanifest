@@ -1,0 +1,10 @@
+{
+  "name": "English Fun Land – Bé Học Tiếng Anh",
+  "short_name": "English Fun",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff4c7",
+  "theme_color": "#ff5fa2",
+  "lang": "vi",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
